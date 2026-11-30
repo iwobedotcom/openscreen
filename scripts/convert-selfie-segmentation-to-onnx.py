@@ -50,6 +50,8 @@ import numpy as np
 import onnx
 from onnx import helper, numpy_helper, shape_inference
 
+import utils.transport
+import utils.session
 HERE = pathlib.Path(__file__).resolve().parent
 MODELS = HERE.parent / "public" / "mediapipe" / "selfie_segmentation"
 
